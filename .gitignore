@@ -1,0 +1,9 @@
+*.o
+koncert
+logs/
+.vs/
+x64/
+Debug/
+Release/
+*.vcxproj*
+*.sln
